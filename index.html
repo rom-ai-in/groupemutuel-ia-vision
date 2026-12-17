@@ -1,232 +1,173 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex, nofollow">
-<title>Vision prestations — Groupe Mutuel</title>
-<meta name="description" content="Proposition indépendante pour Groupe Mutuel. L'agent prépare, vérifie, relance et résume. L'humain décide.">
+<html lang="fr" data-base=""><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>Vision – Vision prestations</title>
+<meta name="description" content="Concept indépendant pour Groupe Mutuel. Démonstration non officielle, données fictives.">
 <meta name="theme-color" content="#00313F">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23003D4C'/%3E%3Crect x='6' y='14' width='20' height='4' fill='%23F2A900'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/notosans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/journey.css">
-</head>
-<body>
-<a class="skip" href="#main" data-i="skip">Aller au contenu</a>
-<div class="banner"><div class="row"><span data-i="banner">Concept indépendant — proposition non officielle. Volumes et gains : hypothèses.</span>
-<div class="langs" role="group" aria-label="Langue"><button type="button" data-l="fr">FR</button><button type="button" data-l="de">DE</button><button type="button" data-l="it">IT</button><button type="button" data-l="en">EN</button></div></div></div>
-<header class="top">
-  <div class="bar"><a class="brand" href="#1"><span class="mk" aria-hidden="true"></span><span><b>Vision prestations</b><small>Groupe Mutuel</small></span></a></div>
-  <nav class="rail" aria-label="Étapes">
-    <button type="button" data-go="1"><b>1</b><span data-i="nav.1">Vision</span></button>
-    <button type="button" data-go="2"><b>2</b><span data-i="nav.2">Méthode</span></button>
-    <button type="button" data-go="3"><b>3</b><span data-i="nav.3">Prioriser</span></button>
-    <button type="button" data-go="4"><b>4</b><span data-i="nav.4">Estimer</span></button>
-    <button type="button" data-go="5"><b>5</b><span data-i="nav.5">Essai</span></button>
-    <button type="button" data-go="6"><b>6</b><span data-i="nav.6">Accompagner</span></button>
-  </nav>
-  <div class="meter" aria-hidden="true"><span id="meter"></span></div>
-</header>
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/data.js"></script><script defer src="assets/engine.js"></script><script defer src="assets/app.js"></script><script defer src="assets/pitch.js"></script></head><body>
+<a class="skip" href="#main" data-k="a11y.skip">Aller au contenu</a>
+<div class="svc"><div class="wrap"><span data-k="svc.t">Concept indépendant – démonstration non officielle, données fictives</span><div class="langs" id="langs"><button data-l="fr">FR</button><button data-l="de">DE</button><button data-l="it">IT</button><button data-l="en">EN</button></div></div></div>
+<header class="top"><div class="wrap bar1"><a class="brand" href="index.html"><span class="mk" aria-hidden="true"></span><b>Vision prestations</b><span data-k="h.prog">Groupe Mutuel</span></a></div>
+<div class="wrap"><nav class="tabs" id="pnav" aria-label="Navigation"><a href="index.html" data-k="nav.s1" class="on" aria-current="page">1 · Vision</a><a href="identifier.html" data-k="nav.s2">2 · Identifier</a><a href="outils/priorisation.html" data-k="nav.s3">3 · Prioriser</a><a href="outils/simulateur.html" data-k="nav.s4">4 · ROI</a><a href="outils/pilotage.html" data-k="nav.s5">5 · Pilotage</a><a href="action.html" data-k="nav.s6">6 · Essai</a><a href="accompagnement.html" data-k="nav.s7">7 · Accompagner</a><a href="outils/cas-usage.html" data-k="nav2.uc" class="sep">Cas d'usage</a><a href="outils/processus.html" data-k="nav2.proc">Processus</a><a href="methodologie.html" data-k="nav2.meth">Méthode</a></nav></div></header>
 <main id="main">
-<section class="step" data-n="1">
-  <p class="kicker" data-i="s1.k">Étape 1</p>
-  <h1 data-i="s1.h">Développer une vision</h1>
-  <p class="lead" data-i="s1.lead">L'agent prépare, vérifie, relance et résume. L'humain décide.</p>
-  <ol class="flow">
-    <li><b>01</b><span data-i="flow.1">La pièce arrive. L'agent la lit et prépare.</span></li>
-    <li><b>02</b><span data-i="flow.2">Il signale l'oubli, le doublon, l'écart.</span></li>
-    <li><b>03</b><span data-i="flow.3">Une personne confirme, puis décide.</span></li>
-  </ol>
-  <h2 data-i="s1.ex.h">Huit situations</h2>
-  <p class="sub" data-i="s1.ex.l">Tirées du métier des prestations. Chacune se mesure au cadrage.</p>
-  <div class="cards" id="cards"></div>
-  <h2 data-i="s1.need.h">Ce qu'il faut réunir pour réussir</h2>
-  <p class="sub" data-i="s1.need.l">Ces éléments se construisent au début. Ils décrivent un passage à l'échelle, pas un manque de l'existant.</p>
-  <ol class="needs">
-    <li><i>1</i><div><b data-i="s1.n1t">Mesure de départ</b><p data-i="s1.n1">Temps et volumes des tâches, avant de promettre un gain.</p></div></li>
-    <li><i>2</i><div><b data-i="s1.n2t">Cartographie</b><p data-i="s1.n2">Les tâches récurrentes, avec leur déclencheur et leurs pièces.</p></div></li>
-    <li><i>3</i><div><b data-i="s1.n3t">Confidentialité</b><p data-i="s1.n3">Classer les données : public, interne, confidentiel, sensible.</p></div></li>
-    <li><i>4</i><div><b data-i="s1.n4t">Gouvernance</b><p data-i="s1.n4">Qui valide, qui journalise, qui peut arrêter.</p></div></li>
-    <li><i>5</i><div><b data-i="s1.n5t">Critères</b><p data-i="s1.n5">Continuer ou s'arrêter, décidé avant l'essai.</p></div></li>
-    <li><i>6</i><div><b data-i="s1.n6t">Compétences</b><p data-i="s1.n6">Des personnes internes pour tenir le dispositif après l'essai.</p></div></li>
-  </ol>
-</section>
-<section class="step" data-n="2" hidden>
-  <p class="kicker" data-i="s2.k">Étape 2</p>
-  <h1 data-i="s2.h">Identifier vos cas d'usage</h1>
-  <p class="method-name" data-i="s2.method">La méthode Numezis Advisory &amp; Engineering</p>
-  <p class="lead" data-i="s2.lead">Huit étapes. Vos équipes peuvent les refaire. Nous les animons avec vous.</p>
-  <ol class="steps">
-    <li><span class="let">a</span><div><h3 data-i="s2.a.t">Lignes de service</h3><p data-i="s2.a">Lister les prestations et les publics : personne assurée, entreprise, gestionnaire, pilotage.</p></div></li>
-    <li><span class="let">b</span><div><h3 data-i="s2.b.t">Workflows métier</h3><p data-i="s2.b">Pour chaque ligne : déclencheur, étapes, acteurs, systèmes, pièces.</p></div></li>
-    <li><span class="let">c</span><div><h3 data-i="s2.c.t">Tâches récurrentes</h3><p data-i="s2.c">Fréquence, volume annuel, durée, reprises, délais. La mesure de départ est ici.</p></div></li>
-    <li><span class="let">d</span><div><h3 data-i="s2.d.t">Données et confidentialité</h3><p data-i="s2.d">Quatre niveaux. Le niveau dit où héberger, quoi anonymiser, quoi journaliser, qui accède.</p></div></li>
-    <li><span class="let">e</span><div><h3 data-i="s2.e.t">Faisabilité</h3><p data-i="s2.e">Qualité des données, accès, intégration aux systèmes déjà là, maturité, complexité des règles.</p></div></li>
-    <li><span class="let">f</span><div><h3 data-i="s2.f.t">Impact et valeur</h3><p data-i="s2.f">Temps, qualité, délais, expérience, conformité. La valeur annuelle suit la formule.</p></div></li>
-    <li><span class="let">g</span><div><h3 data-i="s2.g.t">Risque et humain dans la boucle</h3><p data-i="s2.g">L'agent assiste, prépare, ou exécute sous contrôle. Les validations sont nommées.</p></div></li>
-    <li><span class="let">h</span><div><h3 data-i="s2.h.t">Fiche cas d'usage</h3><p data-i="s2.hb">Une page par cas. L'exemple plus bas est rempli pour le premier envoi.</p></div></li>
-  </ol>
-  <h2 data-i="s2.d.t">Données et confidentialité</h2>
-  <div class="levels">
-    <article><strong data-i="lvl.pub">Public</strong><p data-i="lvl.pubd">Déjà publié. Aucune donnée de personne.</p></article>
-    <article><strong data-i="lvl.int">Interne</strong><p data-i="lvl.intd">Volumes agrégés. Accès limité aux équipes.</p></article>
-    <article><strong data-i="lvl.conf">Confidentiel</strong><p data-i="lvl.confd">Contrats, salaires, dossiers nominatifs. Accès au besoin, journal.</p></article>
-    <article class="sens"><strong data-i="lvl.sens">Sensible</strong><p data-i="lvl.sensd">Santé, secret médical, assurances sociales. Hébergement en Suisse, anonymisation pour les essais, journal, accès restreint.</p></article>
-  </div>
-  <h2 data-i="s2.f.t">Impact et valeur</h2>
-  <div class="formula"><b data-i="formula">Valeur annuelle = volume × part éligible × adoption × minutes × coût horaire.</b><span data-i="formula.n">Hypothèses, à mesurer. Le modèle retient ensuite 80 % de cette valeur.</span></div>
-  <h2 data-i="s2.g.t">Risque et humain dans la boucle</h2>
-  <div class="autos">
-    <article><h3 data-i="auto.1">Assiste</h3><p data-i="auto.1d">Suggère. La personne agit.</p></article>
-    <article><h3 data-i="auto.2">Prépare</h3><p data-i="auto.2d">Préremplit. Une personne valide avant l'envoi.</p></article>
-    <article><h3 data-i="auto.3">Exécute sous contrôle</h3><p data-i="auto.3d">Agit après une validation explicite. Aucune décision de prestation.</p></article>
-  </div>
-  <h2 data-i="s2.run.h">Comment nous l'animons</h2>
-  <div class="run">
-    <article><p class="when" data-i="s2.w1.d">Demi-journée</p><h3 data-i="s2.w1.t">Atelier de découverte</h3><p data-i="s2.w1">Équipes métier dans la même pièce. On liste les lignes et les tâches candidates.</p><p class="out"><b data-i="receives">Vous recevez</b> <span data-i="s2.w1.r">La liste partagée, et les questions de mesure.</span></p></article>
-    <article><p class="when" data-i="s2.w2.d">Environ 5 jours</p><h3 data-i="s2.w2.t">Cadrage</h3><p data-i="s2.w2">Cartographie, mesure de départ, backlog priorisé.</p><p class="out"><b data-i="receives">Vous recevez</b> <span data-i="s2.w2.r">La carte des parcours, les volumes mesurés, l'ordre des cas.</span></p></article>
-  </div>
-  <h2 data-i="s2.fiche.h">Une fiche, remplie</h2>
-  <p class="sub" data-i="s2.fiche.l">Exemple sur le premier envoi. Les chiffres sont des hypothèses.</p>
-  <article class="fiche"><header><p>UC-01</p><h3 id="ficheTitle"></h3></header><div class="body" id="ficheBody"></div></article>
-</section>
-<section class="step" data-n="3" hidden>
-  <p class="kicker" data-i="s3.k">Étape 3</p>
-  <h1 data-i="s3.h">Prioriser</h1>
-  <p class="lead" data-i="s3.lead">Cinq questions. Une matrice. Le détail des quinze cas se déplie ensuite.</p>
-  <ul class="axes">
-    <li><b data-i="s3.a1t">Valeur</b><span data-i="s3.a1">Le gain annuel calculé, la qualité du dossier, l'expérience.</span></li>
-    <li><b data-i="s3.a2t">Faisabilité</b><span data-i="s3.a2">Données, systèmes déjà en place, délai jusqu'à un effet mesurable.</span></li>
-    <li><b data-i="s3.a3t">Risque LPD</b><span data-i="s3.a3">Santé et secret. Plus le risque est haut, plus la faisabilité baisse.</span></li>
-    <li><b data-i="s3.a4t">Fiabilité</b><span data-i="s3.a4">La règle est stable, et une personne peut vérifier le résultat.</span></li>
-    <li><b data-i="s3.a5t">Humain dans la boucle</b><span data-i="s3.a5">Qui valide. Le système ne prend pas la décision de prestation.</span></li>
-  </ul>
-  <div class="stage">
-  <div class="plot" id="plot"></div>
-  <div>
-  <p class="sub" data-i="s3.axis">La valeur est en haut. La faisabilité va vers la droite.</p>
-  <div class="legend">
-    <span class="qw" data-i="q.qw">Gains rapides</span>
-    <span class="sb" data-i="q.sb">Paris stratégiques</span>
-    <span class="fi" data-i="q.fi">À préparer</span>
-    <span class="dp" data-i="q.dp">À écarter</span>
-  </div>
-  <p class="sub" data-i="s3.note">Les points ambre sont les trois cas de l'essai. À écarter signifie hors de la première vague : le cas peut revenir si la mesure change.</p>
-  <p class="hit" id="hit"></p>
-  </div>
-  </div>
-  <h2 data-i="s3.more">Les quinze cas</h2>
-  <div class="backlog" id="backlog"></div>
-</section>
-<section class="step" data-n="4" hidden>
-  <p class="kicker" data-i="s4.k">Étape 4</p>
-  <h1 data-i="s4.h">Estimer le ROI</h1>
-  <p class="lead" data-i="s4.lead">Trois lectures d'une même hypothèse. Tout se mesure au cadrage.</p>
-  <p class="rule" data-i="s4.rule">Le gain valorise une capacité libérée. Ce n'est pas une économie garantie.</p>
-  <div class="formula"><b data-i="formula">Valeur annuelle = volume × part éligible × adoption × minutes × coût horaire.</b><span data-i="formula.n">Hypothèses, à mesurer. Le modèle retient ensuite 80 % de cette valeur.</span></div>
-  <p class="lead" id="midline"></p>
-  <div class="scen" id="scen"></div>
-  <div class="sim">
-    <h2 data-i="s4.sim">Ajuster deux hypothèses</h2>
-    <p class="sub" data-i="s4.simn">Les trois cartes suivent ces curseurs. Rien ici n'est un devis.</p>
-    <div class="sliders">
-      <div><label for="rate" data-i="s4.rate">Coût horaire</label><input id="rate" type="range" min="70" max="160" step="5" value="110"><output id="rateOut" for="rate">110 CHF</output></div>
-      <div><label for="adopt" data-i="s4.adopt">Adoption, en % de l'hypothèse</label><input id="adopt" type="range" min="50" max="150" step="5" value="100"><output id="adoptOut" for="adopt">100 %</output></div>
-    </div>
-  </div>
-  <div class="fold">
-    <details>
-      <summary data-i="s4.postes">Les six postes de coûts</summary>
-      <p data-i="s4.hyp1">Essai, 8 à 12 semaines : 220 000, 320 000 ou 450 000 CHF. Ordre : ambitieux, moyen, prudent.</p>
-      <p data-i="s4.hyp2">Intégration du socle aux parcours existants : 280 000, 420 000 ou 650 000 CHF. Le paramétrage de chaque cas s'ajoute.</p>
-      <p data-i="s4.hyp3">Hébergement en Suisse : 80 000, 120 000 ou 180 000 CHF à la mise en place, puis 90 000, 140 000 ou 220 000 CHF par an.</p>
-      <p data-i="s4.hyp4">Consommation des modèles : 0,02, 0,05 ou 0,10 CHF par opération assistée.</p>
-      <p data-i="s4.hyp5">Exploitation : 120 000, 180 000 ou 260 000 CHF par an.</p>
-      <p data-i="s4.hyp6">Gouvernance et conformité : 70 000, 110 000 ou 180 000 CHF par an.</p>
-      <p data-i="s4.hyp7">Une majoration de 10 % couvre le résidu. Les cartes l'incluent. Si l'essai s'arrête, seule la ligne Essai est engagée.</p>
-      <div class="postes" id="postes"></div>
-    </details>
-  </div>
-</section>
-<section class="step" data-n="5" hidden>
-  <p class="kicker" data-i="s5.k">Étape 5</p>
-  <h1 data-i="s5.h">Passer à l'action</h1>
-  <p class="lead" data-i="s5.lead">Huit à douze semaines. Trois cas. Une décision à la fin.</p>
-  <div class="blocks">
-    <article><h3 data-i="s5.1t">Périmètre</h3><p data-i="s5.1">Lecture avant l'envoi, suivi des pièces, déclaration d'incapacité. Pièces fictives ou anonymisées.</p></article>
-    <article><h3 data-i="s5.2t">Indicateurs</h3><p data-i="s5.2">Complétude du premier envoi. Champs confirmés sans correction. Temps pour préparer une déclaration. Les seuils se fixent en semaine 2.</p></article>
-    <article><h3 data-i="s5.3t">Continuer ou s'arrêter</h3><p data-i="s5.3">On continue si la mesure, projetée à un usage réaliste, dépasse le seuil de la colonne retenue. On s'arrête en cas d'incident de protection des données, de décision de prestation prise par le système, ou d'un gain sous le seuil prudent. Avant cette décision, seule la ligne Essai est engagée.</p></article>
-    <article><h3 data-i="s5.4t">Gouvernance</h3><p data-i="s5.4">Sponsors métier et direction Technologie. Revue protection des données avant toute donnée réelle. Un point de 30 minutes toutes les deux semaines. Décision entre la semaine 10 et la semaine 12.</p></article>
-    <article><h3 data-i="s5.5t">Protection des données</h3><p data-i="s5.5">LPD : les données de santé sont sensibles. Hébergement en Suisse. Journal. Humain dans la boucle. Analyse d'impact avant un jeu réel. Aucune décision individuelle automatisée.</p></article>
-  </div>
-</section>
-<section class="step" data-n="6" hidden>
-  <p class="kicker" data-i="s6.k">Étape 6</p>
-  <h1 data-i="s6.h">Comment nous vous accompagnons</h1>
-  <p class="lead" data-i="s6.lead">Quatre formats. Pas de prix sur cette page. Le premier pas est un échange.</p>
-  <ol class="frise">
-    <li><span class="n">1</span><p class="when" data-i="s6.1d">Demi-journée</p><h3 data-i="s6.1t">Atelier de découverte</h3><p data-i="s6.1">Voir les lignes de service et les tâches qui méritent une mesure.</p><p class="out" data-i="s6.1r">Vous recevez une liste partagée, et les questions à poser aux équipes.</p></li>
-    <li><span class="n">2</span><p class="when" data-i="s6.2d">Environ 5 jours</p><h3 data-i="s6.2t">Cadrage</h3><p data-i="s6.2">Cartographier, mesurer, ordonner.</p><p class="out" data-i="s6.2r">Vous recevez la carte des parcours, la mesure de départ, le backlog priorisé.</p></li>
-    <li><span class="n">3</span><p class="when" data-i="s6.3d">8 à 12 semaines</p><h3 data-i="s6.3t">Essai</h3><p data-i="s6.3">Tenir les trois cas, avec les critères déjà posés.</p><p class="out" data-i="s6.3r">Vous recevez les mesures, et une décision : arrêter, ajuster, ou préparer une suite.</p></li>
-    <li><span class="n">4</span><p class="when" data-i="s6.4d">Au rythme convenu</p><h3 data-i="s6.4t">Déploiement et accompagnement</h3><p data-i="s6.4">Mesurer le gain chaque mois. Transférer. Documenter.</p><p class="out" data-i="s6.4r">Vous recevez un dispositif tenu par vos équipes, et une lecture mensuelle.</p></li>
-  </ol>
-  <a class="cta" id="cta" href="mailto:romain.magnin@gmail.com" data-i="s6.cta">Demander un échange de 30 minutes</a>
-  <p class="quiet"><a href="https://advisory.numezis.com">advisory.numezis.com</a></p>
-  <div class="sign">
-    <h2 data-i="s6.who">Numezis Advisory &amp; Engineering</h2>
-    <p class="role" data-i="s6.role">Romain Magnin, fondateur et directeur</p>
-    <p data-i="s6.bio">Romain Magnin a dirigé l'intelligence artificielle et l'innovation chez Forvis Mazars en Suisse et au niveau du groupe, sur des projets déployés dans un réseau présent dans plus de 120 pays.</p>
-  </div>
-  <div id="annexe">
-    <h2 data-i="s6.ax">Annexe</h2>
-    <p class="sub" data-i="s6.axl">Sources, processus, méthode de score. Pour le détail.</p>
-    <div class="fold">
-      <details>
-        <summary data-i="ax.ctx">Contexte, consulté le 17 décembre 2026</summary>
-        <p data-i="ax.c1">Groupe Mutuel, à Martigny, est un assureur maladie et prévoyance. Les chiffres qui suivent viennent du rapport annuel 2025. Ils décrivent l'existant. Ils ne sont pas additionnés au gain de cette proposition.</p>
-        <p data-i="ax.c2">Résultat consolidé 115,2 millions CHF. 1 315 000 clients individuels. 31 600 entreprises. Primes acquises 6,544 milliards. Prestations 6,118 milliards. 2 664 collaborateurs.</p>
-        <p data-i="ax.c3">Le contrôle des factures et la digitalisation ont réduit les prestations de 727 millions CHF en 2025, selon le rapport. C'est un résultat déjà obtenu.</p>
-        <p data-i="ax.c4">L'espace client permet déjà d'envoyer des factures et de suivre un remboursement. L'espace entreprise reçoit déjà les déclarations. HumanCare accompagne déjà les incapacités. La proposition s'ajoute à ces parcours.</p>
-        <p><a href="https://report.groupemutuel.ch/fr/" rel="noopener">report.groupemutuel.ch</a><br>
-        <a href="https://report.groupemutuel.ch/fr/groupe-mutuel-holding.html" rel="noopener">Groupe Mutuel Holding</a><br>
-        <a href="https://www.groupemutuel.ch/fr/clients-prives/nos-services/espace-client.html" rel="noopener">Espace client</a><br>
-        <a href="https://www.groupemutuel.ch/fr/entreprises/Service-Clients/Espace-client-entreprise.html" rel="noopener">Espace client entreprise</a><br>
-        <a href="https://www.groupemutuel.ch/fr/entreprises/gestion-sante-entreprise/humancare.html" rel="noopener">HumanCare</a><br>
-        <a href="https://www.groupemutuel.ch/fr/clients-prives/nos-services/Remboursements/nouveaux-systemes-tarifications-ambulatoires.html" rel="noopener">Tarifs ambulatoires</a><br>
-        <a href="https://www.bag.admin.ch/fr/tardoc-et-forfaits-ambulatoires" rel="noopener">OFSP — TARDOC</a><br>
-        <a href="https://www.fedlex.admin.ch/eli/cc/2022/491/fr" rel="noopener">LPD, RS 235.1</a><br>
-        <a href="https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/fr" rel="noopener">LAMal, RS 832.10</a><br>
-        <a href="https://www.fedlex.admin.ch/eli/cc/2002/510/fr" rel="noopener">LPGA, RS 830.1</a></p>
-      </details>
-      <details>
-        <summary data-i="ax.proc">Cartographie des processus</summary>
-        <p data-i="ax.p1">Quatorze parcours de travail. Chaque volume, dans le modèle, est une hypothèse.</p>
-        <div class="procs" id="procs"></div>
-      </details>
-      <details>
-        <summary data-i="ax.score">Méthode de score</summary>
-        <p data-i="ax.s1">La valeur et la faisabilité vont de 1 à 5. Le risque sur les données de santé abaisse la faisabilité. Un cas est un gain rapide quand les deux notes atteignent 3. Les poids : valeur 30, 20, 15, 20 et 15 %. Faisabilité 25, 20, 20, 20 et 15 %.</p>
-        <ul class="axes" id="axes"></ul>
-      </details>
-      <details>
-        <summary data-i="ax.gl">Abréviations</summary>
-        <p data-i="gl.1">EPT : équivalent plein temps, 1 680 heures dans le modèle.</p>
-        <p data-i="gl.2">VAN : valeur actuelle nette, gains moins coûts sur 5 ans, actualisés à 3 %.</p>
-        <p data-i="gl.3">LPD : loi fédérale sur la protection des données. Les données de santé sont sensibles.</p>
-        <p data-i="gl.4">LAMal, LCA, LAA, IJM : assurance obligatoire des soins, contrat d'assurance, accidents, indemnités journalières maladie.</p>
-      </details>
-    </div>
-  </div>
-</section>
-<div class="pager" id="pager">
-  <button type="button" class="text" id="prev" data-i="prev">Étape précédente</button>
-  <button type="button" class="next" id="next" data-i="next">Étape suivante</button>
+<section class="hero"><div class="wrap">
+<p class="eyebrow" data-k="p.eb">Proposition · décembre 2026</p>
+<h1 data-k="p.h1">Des dossiers complets dès le premier envoi, et une décision qui reste humaine</h1>
+<p class="sub" data-k="p.sub">Une proposition pour Groupe Mutuel : aider la personne assurée, l'entreprise et le gestionnaire à déposer, suivre et contrôler les prestations, sans remplacer le jugement professionnel.</p>
+<div class="cta"><a class="btn mail" href="mailto:romain.magnin@gmail.com" data-k="p.mail">Demander un échange de 30 minutes</a><a class="btn sec" href="#proposition" data-k="p.cta">Voir la proposition d'essai</a></div>
+<div class="kpis">
+<div class="kpi"><b data-k="p.k1b">3</b><span data-k="p.k1l">parcours de l'essai</span></div>
+<div class="kpi"><b data-k="p.k2b">15</b><span data-k="p.k2l">cas chiffrés, hypothèses visibles</span></div>
+<div class="kpi"><b data-k="p.k3b">8–12</b><span data-k="p.k3l">semaines pour un essai encadré</span></div>
 </div>
+</div></section>
+
+<section class="s alt" id="agentique"><div class="wrap">
+<p class="kicker" data-k="s1.k">Étape 1</p>
+<h2 data-k="s1.h">Développer une vision</h2>
+<p class="lead" data-k="s1.lead">L'agent prépare, vérifie, relance et résume. L'humain décide.</p>
+<div class="grid g3">
+<article class="card"><h3 data-k="v.b1t">Préparer</h3><p data-k="flow.1">La pièce arrive. L'agent la lit et prépare.</p></article>
+<article class="card"><h3 data-k="v.b2t">Vérifier et relancer</h3><p data-k="flow.2">Il signale l'oubli, le doublon, l'écart.</p></article>
+<article class="card"><h3 data-k="v.b3t">Laisser décider</h3><p data-k="flow.3">Une personne confirme, puis décide.</p></article>
+</div>
+<h2 data-k="s1.ex.h">Huit situations</h2>
+<p class="lead" data-k="s1.ex.l">Tirées du métier des prestations. Chacune se mesure au cadrage.</p>
+<div class="grid g2" id="pEight"></div>
+<h2 data-k="s1.need.h">Ce qu'il faut réunir pour réussir</h2>
+<p class="lead" data-k="s1.need.l">Ces éléments se construisent au début. Ils décrivent un passage à l'échelle, pas un manque de l'existant.</p>
+<div class="grid g3">
+<article class="card"><h3 data-k="s1.n1t">Mesure de départ</h3><p data-k="s1.n1">Temps et volumes des tâches, avant de promettre un gain.</p></article>
+<article class="card"><h3 data-k="s1.n2t">Cartographie</h3><p data-k="s1.n2">Les tâches récurrentes, avec leur déclencheur et leurs pièces.</p></article>
+<article class="card"><h3 data-k="s1.n3t">Confidentialité</h3><p data-k="s1.n3">Classer les données : public, interne, confidentiel, sensible.</p></article>
+<article class="card"><h3 data-k="s1.n4t">Gouvernance</h3><p data-k="s1.n4">Qui valide, qui journalise, qui peut arrêter.</p></article>
+<article class="card"><h3 data-k="s1.n5t">Critères</h3><p data-k="s1.n5">Continuer ou s'arrêter, décidé avant l'essai.</p></article>
+<article class="card"><h3 data-k="s1.n6t">Compétences</h3><p data-k="s1.n6">Des personnes internes pour tenir le dispositif après l'essai.</p></article>
+</div>
+</div></section>
+
+<section class="s" id="contexte"><div class="wrap">
+<div class="head"><div class="eyebrow" data-k="p.why.eb">Ce qui existe déjà</div><h2 data-k="p.why.h">Un assureur qui contrôle, digitalise et accompagne</h2>
+<p class="lead" data-k="p.why.l">Groupe Mutuel, à Martigny, couvre l'assurance obligatoire des soins (LAMal), les complémentaires (LCA) et, pour les entreprises, les indemnités journalières maladie et l'assurance-accidents (LAA). Les services numériques sont déjà là. La proposition s'y ajoute.</p></div>
+<div class="grid g3">
+<article class="card"><h3 data-k="p.c1t">Le rapport 2025</h3><p data-k="p.c1">1,315 million de clients individuels, 949'500 assurés à l'assurance obligatoire des soins au 1er janvier 2026, 31'600 clients entreprises. Primes acquises : 6,544 milliards de francs. Prestations : 6,118 milliards. Résultat consolidé : 115,2 millions. 2'664 collaborateurs, 39 agences, 6 centres de service.</p></article>
+<article class="card"><h3 data-k="p.c2t">Le contrôle des factures</h3><p data-k="p.c2">Le rapport attribue 727 millions de francs de réduction des coûts en 2025 au contrôle des factures et à la digitalisation (656 millions en 2024). C'est un résultat déjà obtenu. Les montants de cette proposition sont un potentiel supplémentaire, à mesurer à part, pas une correction de ce chiffre.</p></article>
+<article class="card"><h3 data-k="p.c3t">L'espace client et l'application</h3><p data-k="p.c3">734'000 personnes utilisent l'espace client, soit environ 54 % des clients individuels. On y envoie une facture, on suit un remboursement, la franchise et les documents. L'application a reçu un App Award ISTQ en 2025. L'espace entreprise reçoit déjà les déclarations d'accident, de maladie et de maternité.</p></article>
+</div>
+<p class="src" data-k="p.why.src">Sources : rapport annuel 2025, report.groupemutuel.ch/fr, pages Groupe Mutuel Holding, clients individuels, clients entreprises et finances, consultées le 17.12.2026. Pages espace client, espace client entreprise et HumanCare, groupemutuel.ch, même date.</p>
+</div></section>
+
+<section class="s alt" id="vision"><div class="wrap">
+<div class="head"><div class="eyebrow" data-k="p.vis.eb">Ce que l'on propose</div><h2 data-k="p.vis.h">Lire les pièces avant l'envoi, puis laisser la personne décider</h2>
+<p class="lead" data-k="p.vis2">Le dossier incomplet est le point de friction le plus visible : une ordonnance manque, une page QR n'est pas jointe, un salaire déclaré ne correspond pas au précédent. L'assistance prépare, signale et suit. Elle ne tranche ni la couverture, ni le montant, ni la fin d'une incapacité.</p></div>
+<div class="grid g3">
+<article class="card"><div class="n">01</div><h3 data-k="p.j1t">Dépôt complet</h3><p data-k="p.j1">La personne assurée voit ce qui a été lu sur la facture, l'ordonnance et le justificatif. Un doublon déjà payé et une page QR manquante bloquent l'envoi. Elle confirme, puis envoie.</p></article>
+<article class="card"><div class="n">02</div><h3 data-k="p.j2t">Suivi lisible</h3><p data-k="p.j2">Chaque pièce a une date, un destinataire et l'action attendue : la personne, le gestionnaire, ou plus personne. La relance part quand le délai convenu est dépassé, pas avant.</p></article>
+<article class="card"><div class="n">03</div><h3 data-k="p.j3t">Déclaration d'entreprise</h3><p data-k="p.j3">Le certificat déjà envoyé par le collaborateur n'est pas redemandé. Le salaire, la cause, le taux et le délai d'attente sont préremplis et marqués : la personne des ressources humaines les vérifie avant d'envoyer.</p></article>
+</div>
+</div></section>
+
+<section class="s" id="methode"><div class="wrap">
+<div class="head"><div class="eyebrow" data-k="p.how.eb">Méthode</div><h2 data-k="p.how.h">Quatre temps, avec vos équipes</h2></div>
+<div class="grid g4">
+<article class="step"><div class="n">1</div><h3 data-k="p.ph1t">Cadrer</h3><p data-k="p.ph1d">Reprendre les volumes réels des dépôts, des déclarations d'incapacité et des contrôles. Remplacer les hypothèses de ce dossier par vos chiffres.</p></article>
+<article class="step"><div class="n">2</div><h3 data-k="p.ph2t">Choisir</h3><p data-k="p.ph2d">Noter les cas sur dix critères. Garder ceux qui tiennent dans l'application et l'espace entreprise, sans nouveau portail.</p></article>
+<article class="step"><div class="n">3</div><h3 data-k="p.ph3t">Essayer</h3><p data-k="p.ph3d">Huit à douze semaines sur les trois parcours de l'essai. Pièces fictives ou anonymisées. Une personne valide chaque résultat.</p></article>
+<article class="step"><div class="n">4</div><h3 data-k="p.ph4t">Décider</h3><p data-k="p.ph4d">Au terme de l'essai : arrêter, ajuster, ou préparer un pilote sur un portefeuille limité. La décision est écrite.</p></article>
+</div>
+</div></section>
+
+<section class="s alt" id="premiers"><div class="wrap">
+<div class="head"><div class="eyebrow" data-k="p.uc.eb">Cas mis en avant</div><h2 data-k="p.uc.h">Les trois parcours de l'essai</h2>
+<p class="lead" data-k="p.uc.l">Ils correspondent aux cas UC-01, UC-02 et UC-03. Les montants sont le scénario moyen du modèle, à valider. La liste complète est dans Cas d'usage.</p></div>
+<div class="grid g3" id="pFeatured"></div>
+<p class="src"><a href="outils/cas-usage.html" data-k="p.uc.more">Voir les quinze cas et leurs formules</a></p>
+</div></section>
+
+<section class="s" id="chiffres"><div class="wrap">
+<div class="head"><div class="eyebrow" data-k="p.fig.eb">Ordre de grandeur</div><h2 data-k="p.fig.h">Trois scénarios, une hypothèse à vérifier</h2>
+<p class="lead" data-k="p.fig.l">La lecture de travail est le scénario moyen. Prudent veut dire peu d'usage et des coûts hauts. Ambitieux veut dire davantage d'usage et des coûts bas. Chaque montant est une hypothèse. Rien n'est ajouté aux 727 millions déjà publiés.</p></div>
+<div class="grid g3" id="pFig"></div>
+<p class="src" data-k="p.fig.cap">Scénario moyen, lecture de travail. Les trois colonnes sont dessous.</p>
+<div id="pScen"></div>
+<div class="grid g2" style="margin-top:22px">
+<article class="card"><h3 data-k="p.cost.pocT">Essai</h3><p data-k="p.cost.poc">8 à 12 semaines. Trois cas prioritaires et un signalement de tarif, sur pièces fictives ou anonymisées, avec une analyse d'impact avant toute donnée réelle. Hypothèse avant majoration : 220&nbsp;000, 320&nbsp;000 ou 450&nbsp;000 francs. Ce montant est inclus une fois dans les coûts uniques. Si l'essai s'arrête, c'est le seul poste engagé.</p></article>
+<article class="card"><h3 data-k="p.cost.intT">Intégration</h3><p data-k="p.cost.int">Branchement du socle sur l'espace client, l'espace entreprise et le poste du gestionnaire : 280&nbsp;000, 420&nbsp;000 ou 650&nbsp;000 francs. Paramétrage de chaque cas sur cette couche, pas une nouvelle application : classe 1, 50&nbsp;000 / 85&nbsp;000 / 130&nbsp;000 ; classe 2, 100&nbsp;000 / 170&nbsp;000 / 270&nbsp;000 ; classe 3, 180&nbsp;000 / 300&nbsp;000 / 460&nbsp;000. Plus 15&nbsp;%, 25&nbsp;% ou 40&nbsp;% pour entrer le cas dans le parcours qui existe déjà. Avant majoration.</p></article>
+<article class="card"><h3 data-k="p.cost.hostT">Hébergement en Suisse</h3><p data-k="p.cost.host">Mise en place 80&nbsp;000, 120&nbsp;000 ou 180&nbsp;000 francs, puis 90&nbsp;000, 140&nbsp;000 ou 220&nbsp;000 francs par an pour les journaux, les sauvegardes et un environnement dédié. Hypothèse de charge, pas une offre d'hébergeur.</p></article>
+<article class="card"><h3 data-k="p.cost.modT">Consommation de modèles</h3><p data-k="p.cost.mod">Une transaction est une lecture ou une préparation. Prix hypothèse : 0,02, 0,05 ou 0,10 franc. Nombre = volume × part éligible × adoption. Exemple, scénario moyen, premier dépôt : 450&nbsp;000 × 45&nbsp;% × 0,05 franc, soit environ 10&nbsp;000 francs par an.</p></article>
+<article class="card"><h3 data-k="p.cost.opsT">Exploitation</h3><p data-k="p.cost.ops">Socle : 120&nbsp;000, 180&nbsp;000 ou 260&nbsp;000 francs par an, pour la supervision, les consignes et le support. Plus, pour chaque cas, 10&nbsp;%, 15&nbsp;% ou 22&nbsp;% du paramétrage, chaque année dès la vague.</p></article>
+<article class="card"><h3 data-k="p.cost.govT">Gouvernance et conformité</h3><p data-k="p.cost.gov">Socle : 70&nbsp;000, 110&nbsp;000 ou 180&nbsp;000 francs par an, pour la protection des données, le journal et la revue des consignes. Plus un montant unique par cas selon le risque : faible 8&nbsp;000 / 15&nbsp;000 / 25&nbsp;000, moyen 25&nbsp;000 / 45&nbsp;000 / 80&nbsp;000, élevé 60&nbsp;000 / 110&nbsp;000 / 180&nbsp;000. Avant majoration.</p></article>
+</div>
+<p class="src" data-k="p.cost.rule">L'ordre des trois nombres d'une hypothèse est ambitieux, moyen, prudent. Les totaux des cartes incluent une majoration de 10&nbsp;%. La montée en charge est 20&nbsp;%, 50&nbsp;%, 80&nbsp;%, puis 100&nbsp;%. Actualisation 3&nbsp;%. Le seuil de rentabilité est le gain annuel en régime qui annule la valeur actuelle sur 5 ans, coûts inchangés.</p>
+<p class="src" data-k="p.fig.src">Estimations sur 5 ans, taux d'actualisation 3 %. Coût horaire hypothèse : 110 francs. Capacité réalisée : 80 %. Majoration des coûts : 10 %. Détail et curseurs : page Simulateur.</p>
+</div></section>
+
+<section class="s alt" id="risque"><div class="wrap">
+<div class="head"><div class="eyebrow" data-k="p.risk.eb">Protection des données</div><h2 data-k="p.risk.h">Données de santé : hébergement en Suisse, décision humaine</h2></div>
+<div class="grid g3">
+<article class="card"><h3 data-k="p.r1t">Données sensibles</h3><p data-k="p.r1">Les données sur la santé sont des données sensibles (art. 5, let. c, ch. 2 LPD). Le traitement pour les prestations s'appuie sur la loi, notamment l'art. 84 LAMal pour l'assurance obligatoire, et sur le contrat pour l'assurance privée.</p></article>
+<article class="card"><h3 data-k="p.r2t">Secret et contrôle humain</h3><p data-k="p.r2">L'art. 33 LPGA impose le secret aux personnes qui appliquent les assurances sociales. L'art. 21 LPD donne à la personne le droit d'obtenir un examen humain d'une décision individuelle automatisée. Ici, le système ne prend pas cette décision.</p></article>
+<article class="card"><h3 data-k="p.r3t">Où sont les données</h3><p data-k="p.r3">Hébergement en Suisse pour tout essai sur des données réelles. Une analyse d'impact (art. 22 LPD) précède ce jeu de données. Pas d'envoi vers un service hors de Suisse sans les garanties de l'art. 16 LPD. Cette présentation n'envoie aucune pièce.</p></article>
+</div>
+<p class="src" data-k="p.risk.src">Textes : fedlex.admin.ch, LPD RS 235.1, LAMal RS 832.10, LPGA RS 830.1, consultés le 17.12.2026. Le secret médical des soignants relève de l'art. 321 du code pénal : il ne s'ouvre pas parce qu'un assureur numérise une facture.</p>
+</div></section>
+
+<section class="s" id="proposition"><div class="wrap">
+<div class="head"><div class="eyebrow" data-k="p.poc.eb">Proposition</div><h2 data-k="p.poc.h">Un essai de 8 à 12 semaines</h2>
+<p class="lead" data-k="p.poc.l">Périmètre fermé, indicateurs fixés à la semaine 2, décision à la semaine 10 ou 12. Pas de mise en production, pas de paiement, pas d'accès au dossier médical au-delà des pièces déjà déposées. Le montant engagé avant la décision de poursuivre ou d'arrêter est le poste Essai. Les coûts du portefeuille à cinq ans ne sont engagés que si l'essai est poursuivi.</p></div>
+<div class="grid g2">
+<article class="card"><h3 data-k="p.poc.in">Dans l'essai</h3><ul>
+<li data-k="p.poc.i1">Lecture des factures, ordonnances et pages QR sur un jeu de pièces fictives, dans le parcours de dépôt.</li>
+<li data-k="p.poc.i2">Fil de suivi : qui a reçu la pièce, quand, et quelle action est attendue.</li>
+<li data-k="p.poc.i3">Déclaration d'incapacité préremplie pour une entreprise test, avec les champs à vérifier.</li>
+<li data-k="p.poc.i4">Pour le gestionnaire : signalement d'un écart de tarif (code 005 et code 007 le même jour) soumis à sa décision.</li>
+</ul></article>
+<article class="card"><h3 data-k="p.poc.out">Hors de l'essai</h3><ul>
+<li data-k="p.poc.o1">Toute décision de couverture, de montant ou de fin de cas.</li>
+<li data-k="p.poc.o2">Le paiement et les écritures comptables.</li>
+<li data-k="p.poc.o3">L'entraînement sur des données de santé réelles.</li>
+<li data-k="p.poc.o4">Le remplacement du case management HumanCare, ni de ses équipes.</li>
+</ul></article>
+</div>
+<div class="grid g3" style="margin-top:22px">
+<article class="card"><h3 data-k="p.kpi.h">Indicateurs</h3><p data-k="p.kpi.b">Fixés en semaine 2, sur le même jeu de test : part de dépôts complets du premier coup, champs extraits confirmés sans correction, minutes pour préparer une déclaration d'incapacité avec des personnes volontaires des ressources humaines. Seuil non négociable : zéro décision de prestation par le système, zéro incident de protection des données.</p><p data-k="p.kpi.go">Poursuite si les mesures, extrapolées avec un usage que les sponsors jugent réaliste, dépassent le seuil de rentabilité de la colonne de coût retenue. Arrêt en cas d'incident de protection des données, de décision de prestation prise par le système, ou de gain mesuré qui reste sous le seuil du scénario prudent.</p></article>
+<article class="card"><h3 data-k="p.gov.h">Gouvernance</h3><p data-k="p.gov.b">Sponsors métier proposés : Santé individuelle et Santé &amp; Prévoyance Clients Entreprise. Sponsor technologie : direction Technologie. Revue protection des données et sécurité avant tout jeu réel. Comité de 30 minutes toutes les deux semaines. Décision écrite en fin d'essai.</p></article>
+<article class="card"><h3 data-k="p.next.h">Prochaines étapes</h3><p data-k="p.next.b">1. Réunion de cadrage pour valider les volumes et confirmer les trois cas. 2. Accès à des spécimens fictifs ou à la description des formats (facture QR, certificat, déclaration entreprise). 3. Lancement des 8 à 12 semaines. Contact : le lien ci-dessous.</p></article>
+</div>
+</div></section>
+
+<section class="s alt" id="cabinet"><div class="wrap">
+<div class="head"><div class="eyebrow" data-k="p.me.eb">Qui propose</div><h2 data-k="p.me.h">Numezis Advisory &amp; Engineering</h2>
+<p class="lead" data-k="p.me.l">Romain Magnin, fondateur et directeur. Il a dirigé les activités d'intelligence artificielle et d'innovation de Forvis Mazars en Suisse et au niveau du groupe, avec des projets déployés dans un réseau présent dans plus de 120 pays.</p></div>
+<p><a class="btn mail" href="mailto:romain.magnin@gmail.com" data-k="p.mail">Demander un échange de 30 minutes</a></p>
+<p class="src"><a href="https://advisory.numezis.com">advisory.numezis.com</a></p>
+</div></section>
+
+<div class="wrap nextbar"><a class="btn p" href="identifier.html" data-k="next.lbl">Étape suivante</a></div>
 </main>
-<footer><div class="row"><p data-i="footer">Numezis Advisory &amp; Engineering · Romain Magnin · décembre 2026. Concept indépendant. Aucun logo officiel. Les volumes opérationnels sont des hypothèses. Les chiffres publics sont sourcés.</p><p><a href="#6" id="toAnnex" data-i="s6.ax">Annexe</a> · <a href="https://advisory.numezis.com">advisory.numezis.com</a></p></div></footer>
-<script src="assets/data.js"></script>
-<script src="assets/engine.js"></script>
-<script src="assets/copy.js"></script>
-<script src="assets/journey.js"></script>
-</body>
-</html>
+<section class="gloss"><div class="wrap"><details><summary data-k="gl.t">Abréviations</summary><dl>
+<div><dt>EPT</dt><dd data-k="gl.0">équivalent plein temps : 1'680 heures productives par an dans le modèle.</dd></div>
+<div><dt>VAN</dt><dd data-k="gl.1">valeur actuelle nette : gains moins coûts sur 5 ans, ramenés à aujourd'hui.</dd></div>
+<div><dt>ROI</dt><dd data-k="gl.2">retour sur investissement : ce que rapporte chaque franc investi, sur 5 ans.</dd></div>
+<div><dt>POC</dt><dd data-k="gl.3">preuve de concept : un essai court et encadré.</dd></div>
+<div><dt>LAMal</dt><dd data-k="gl.4">loi fédérale sur l'assurance-maladie, assurance obligatoire des soins.</dd></div>
+<div><dt>LCA</dt><dd data-k="gl.5">loi sur le contrat d'assurance : complémentaires et indemnités journalières privées.</dd></div>
+<div><dt>LAA</dt><dd data-k="gl.6">loi sur l'assurance-accidents.</dd></div>
+<div><dt>IJM</dt><dd data-k="gl.7">indemnités journalières en cas de maladie.</dd></div>
+<div><dt>TARDOC</dt><dd data-k="gl.8">structure tarifaire ambulatoire en vigueur depuis le 1er janvier 2026, avec les forfaits ambulatoires.</dd></div>
+<div><dt>LPD</dt><dd data-k="gl.9">loi fédérale sur la protection des données (RS 235.1), en vigueur depuis le 1er septembre 2023.</dd></div>
+<div><dt>AIPD</dt><dd data-k="gl.10">analyse d'impact relative à la protection des données (art. 22 LPD).</dd></div>
+<div><dt>LPGA</dt><dd data-k="gl.11">loi sur la partie générale du droit des assurances sociales. L'art. 33 impose le secret.</dd></div>
+<div><dt>OFSP</dt><dd data-k="gl.12">Office fédéral de la santé publique, surveillance de l'assurance obligatoire des soins.</dd></div>
+<div><dt>FINMA</dt><dd data-k="gl.13">Autorité fédérale de surveillance des marchés financiers, pour l'assurance privée.</dd></div>
+</dl></details></div></section>
+<footer><div class="wrap"><b data-k="f.t">Numezis Advisory &amp; Engineering · Romain Magnin · décembre 2026</b>
+<p class="srcs" data-k="f.n">Concept indépendant. Aucun logo officiel. Les volumes opérationnels sont des hypothèses à valider ensemble. Les chiffres publics sont sourcés.</p>
+<p class="srcs"><a class="btn p mail" href="mailto:romain.magnin@gmail.com" data-k="p.mail">Demander un échange de 30 minutes</a></p>
+<p class="srcs"><a href="https://advisory.numezis.com">advisory.numezis.com</a></p>
+</div></footer>
+<div class="sheet-bg" id="sheetBg"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="grab"></div><div class="sh"><h3 id="shT"></h3><button class="x" id="shX" aria-label="Fermer">×</button></div><div class="sb" id="shB"></div></div>
+</body></html>
